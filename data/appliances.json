@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "refrigerator",
+    "name": "Refrigerator (French Door / Side-by-Side)",
+    "avgLifespanYears": 12,
+    "typicalNewUnitLow": 1100,
+    "typicalNewUnitHigh": 2900,
+    "typicalInstallCost": 150,
+    "commonRepairs": [
+      {
+        "issue": "Ice maker / water inlet valve",
+        "costLow": 180,
+        "costHigh": 360
+      },
+      {
+        "issue": "Evaporator fan or control board",
+        "costLow": 280,
+        "costHigh": 550
+      },
+      {
+        "issue": "Sealed system / compressor replacement",
+        "costLow": 650,
+        "costHigh": 1250
+      }
+    ],
+    "warrantyCovered": true,
+    "warrantyNote": "Covered on full plans (Choice Basic EXCLUDES refrigerators!). Watch Select's $500 cap vs. $1,800+ retail replacements."
+  },
+  {
+    "slug": "washing-machine",
+    "name": "Washing Machine (Front / Top Load)",
+    "avgLifespanYears": 11,
+    "typicalNewUnitLow": 650,
+    "typicalNewUnitHigh": 1350,
+    "typicalInstallCost": 125,
+    "commonRepairs": [
+      {
+        "issue": "Drain pump or door boot seal",
+        "costLow": 190,
+        "costHigh": 380
+      },
+      {
+        "issue": "Main electronic control board",
+        "costLow": 280,
+        "costHigh": 520
+      },
+      {
+        "issue": "Drum bearing / spider arm rebuild",
+        "costLow": 450,
+        "costHigh": 780
+      }
+    ],
+    "warrantyCovered": true,
+    "warrantyNote": "Covered on Total/Complete tiers (excluded on Choice Basic and 2-10 Simply Kitchen). Bearing failures on 8+ yr washers almost always fail the 50% rule."
+  },
+  {
+    "slug": "clothes-dryer",
+    "name": "Clothes Dryer (Gas / Electric)",
+    "avgLifespanYears": 12,
+    "typicalNewUnitLow": 600,
+    "typicalNewUnitHigh": 1250,
+    "typicalInstallCost": 125,
+    "commonRepairs": [
+      {
+        "issue": "Heating element / thermal fuse / belt",
+        "costLow": 160,
+        "costHigh": 320
+      },
+      {
+        "issue": "Gas igniter coils / drum rollers",
+        "costLow": 200,
+        "costHigh": 380
+      },
+      {
+        "issue": "Drive motor or main control board",
+        "costLow": 320,
+        "costHigh": 560
+      }
+    ],
+    "warrantyCovered": true,
+    "warrantyNote": "Simple electric dryers are among the cheapest appliances to repair out of pocket ($160–$320) — compare against a $100–$125 warranty trade fee."
+  },
+  {
+    "slug": "dishwasher",
+    "name": "Built-In Dishwasher",
+    "avgLifespanYears": 10,
+    "typicalNewUnitLow": 550,
+    "typicalNewUnitHigh": 1200,
+    "typicalInstallCost": 225,
+    "commonRepairs": [
+      {
+        "issue": "Drain pump or door latch switch",
+        "costLow": 160,
+        "costHigh": 310
+      },
+      {
+        "issue": "Circulation wash motor",
+        "costLow": 260,
+        "costHigh": 460
+      },
+      {
+        "issue": "Main control module / heating circuit",
+        "costLow": 280,
+        "costHigh": 500
+      }
+    ],
+    "warrantyCovered": true,
+    "warrantyNote": "Included on virtually all appliance plans, but a $350+ motor repair on a 7-year-old $750 dishwasher fails the 50% rule immediately."
+  },
+  {
+    "slug": "oven-range",
+    "name": "Gas or Electric Range / Oven",
+    "avgLifespanYears": 14,
+    "typicalNewUnitLow": 800,
+    "typicalNewUnitHigh": 2400,
+    "typicalInstallCost": 175,
+    "commonRepairs": [
+      {
+        "issue": "Bake igniter or heating element",
+        "costLow": 160,
+        "costHigh": 320
+      },
+      {
+        "issue": "Temperature sensor / burner switch",
+        "costLow": 175,
+        "costHigh": 340
+      },
+      {
+        "issue": "Electronic oven control (ERC) board",
+        "costLow": 350,
+        "costHigh": 680
+      }
+    ],
+    "warrantyCovered": true,
+    "warrantyNote": "Covered across every major provider, though cracked glass-ceramic cooktops are frequently excluded as cosmetic damage."
+  },
+  {
+    "slug": "built-in-microwave",
+    "name": "Built-In / Over-the-Range Microwave",
+    "avgLifespanYears": 9,
+    "typicalNewUnitLow": 320,
+    "typicalNewUnitHigh": 950,
+    "typicalInstallCost": 185,
+    "commonRepairs": [
+      {
+        "issue": "Door interlock switch / thermal fuse",
+        "costLow": 140,
+        "costHigh": 260
+      },
+      {
+        "issue": "Magnetron or high-voltage transformer",
+        "costLow": 240,
+        "costHigh": 440
+      },
+      {
+        "issue": "Touchpad / inverter control board",
+        "costLow": 220,
+        "costHigh": 420
+      }
+    ],
+    "warrantyCovered": true,
+    "warrantyNote": "Over-the-range units under $450 rarely justify any major repair past year 5; built-in drawer microwaves ($1,200+) are worth repairing or warranting."
+  },
+  {
+    "slug": "water-heater",
+    "name": "50-Gallon Tank Water Heater",
+    "avgLifespanYears": 10,
+    "typicalNewUnitLow": 900,
+    "typicalNewUnitHigh": 1650,
+    "typicalInstallCost": 850,
+    "commonRepairs": [
+      {
+        "issue": "Thermocouple / gas control valve",
+        "costLow": 220,
+        "costHigh": 480
+      },
+      {
+        "issue": "Electric heating element / thermostat",
+        "costLow": 180,
+        "costHigh": 360
+      },
+      {
+        "issue": "Leaking tank shell (non-repairable)",
+        "costLow": 1450,
+        "costHigh": 2450
+      }
+    ],
+    "warrantyCovered": true,
+    "warrantyNote": "A leaking steel tank cannot be repaired — always replace. Watch Select's $500 cap and non-covered municipal code upgrade fees ($250–$650)."
+  },
+  {
+    "slug": "central-ac",
+    "name": "Central Air Conditioner (3-Ton)",
+    "avgLifespanYears": 13,
+    "typicalNewUnitLow": 5200,
+    "typicalNewUnitHigh": 8800,
+    "typicalInstallCost": 1800,
+    "commonRepairs": [
+      {
+        "issue": "Dual-run capacitor / contactor",
+        "costLow": 180,
+        "costHigh": 420
+      },
+      {
+        "issue": "Condenser fan or ECM blower motor",
+        "costLow": 480,
+        "costHigh": 1150
+      },
+      {
+        "issue": "Evaporator coil or compressor swap",
+        "costLow": 1450,
+        "costHigh": 2950
+      }
+    ],
+    "warrantyCovered": true,
+    "warrantyNote": "On 11+ yr R-410A systems, coil/compressor bills over $1,600 usually favor replacing with a matched 2026 R-454B unit unless covered by an active warranty."
+  }
+]

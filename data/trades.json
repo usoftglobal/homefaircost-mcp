@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "roofers",
+    "erpSlug": "roofers",
+    "socCode": "47-2181",
+    "title": "Roofers",
+    "shortTitle": "Roofers",
+    "blsOfficialTitle": "Roofers (SOC 47-2181)",
+    "burdenMultiplier": 2.8,
+    "typicalBillableRangeLabel": "$65–$110/hr",
+    "relatedProjects": [
+      "roof-replacement",
+      "metal-roof",
+      "roof-repair"
+    ]
+  },
+  {
+    "slug": "hvac-mechanics",
+    "erpSlug": "hvac",
+    "socCode": "49-9021",
+    "title": "HVAC Mechanics & Installers",
+    "shortTitle": "HVAC Techs",
+    "blsOfficialTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers (SOC 49-9021)",
+    "burdenMultiplier": 3,
+    "typicalBillableRangeLabel": "$85–$135/hr",
+    "relatedProjects": [
+      "hvac-replacement",
+      "heat-pump-installation",
+      "ac-replacement",
+      "furnace-replacement",
+      "ac-repair"
+    ]
+  },
+  {
+    "slug": "plumbers",
+    "erpSlug": "plumbers",
+    "socCode": "47-2152",
+    "title": "Plumbers & Pipefitters",
+    "shortTitle": "Plumbers",
+    "blsOfficialTitle": "Plumbers, Pipefitters, and Steamfitters (SOC 47-2152)",
+    "burdenMultiplier": 3,
+    "typicalBillableRangeLabel": "$85–$140/hr",
+    "relatedProjects": [
+      "water-heater-replacement",
+      "tankless-water-heater",
+      "bathroom-remodel"
+    ]
+  },
+  {
+    "slug": "electricians",
+    "erpSlug": "electricians",
+    "socCode": "47-2111",
+    "title": "Electricians",
+    "shortTitle": "Electricians",
+    "blsOfficialTitle": "Electricians (SOC 47-2111)",
+    "burdenMultiplier": 2.9,
+    "typicalBillableRangeLabel": "$80–$135/hr",
+    "relatedProjects": [
+      "electrical-panel-upgrade",
+      "heat-pump-installation",
+      "tankless-water-heater"
+    ]
+  },
+  {
+    "slug": "carpenters",
+    "erpSlug": "carpenters",
+    "socCode": "47-2031",
+    "title": "Carpenters & Remodelers",
+    "shortTitle": "Carpenters",
+    "blsOfficialTitle": "Carpenters (SOC 47-2031)",
+    "burdenMultiplier": 2.6,
+    "typicalBillableRangeLabel": "$65–$105/hr",
+    "relatedProjects": [
+      "window-replacement",
+      "fence-installation",
+      "bathroom-remodel",
+      "driveway-paving"
+    ]
+  },
+  {
+    "slug": "pest-control",
+    "erpSlug": "pest_control",
+    "socCode": "37-2021",
+    "title": "Pest Control Workers",
+    "shortTitle": "Pest Control",
+    "blsOfficialTitle": "Pest Control Workers (SOC 37-2021)",
+    "burdenMultiplier": 2.7,
+    "typicalBillableRangeLabel": "$52–$80/hr",
+    "relatedProjects": [
+      "pest-control",
+      "termite-treatment"
+    ]
+  },
+  {
+    "slug": "landscaping",
+    "erpSlug": "landscaping",
+    "socCode": "37-3011",
+    "title": "Landscaping & Tree Care Workers",
+    "shortTitle": "Landscaping",
+    "blsOfficialTitle": "Landscaping and Groundskeeping Workers (SOC 37-3011)",
+    "burdenMultiplier": 2.6,
+    "typicalBillableRangeLabel": "$45–$75/hr",
+    "relatedProjects": [
+      "tree-removal"
+    ]
+  }
+]

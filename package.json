@@ -1,0 +1,58 @@
+{
+  "name": "homefaircost-mcp",
+  "version": "1.0.0",
+  "description": "Open-source CLI and MCP server for US home repair & remodel cost estimation, contractor quote auditing, 3-year Home Warranty vs. Cash Reserve breakeven math, and BLS May 2025 OEWS trade wage lookups across 50 states + DC. Backed by HomeFairCost.com.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./mcp": "./src/mcp-server.js"
+  },
+  "bin": {
+    "homefaircost-mcp": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "server.json"
+  ],
+  "mcpName": "io.github.usoftglobal/homefaircost-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "homefaircost",
+    "home-repair-cost",
+    "contractor-quote",
+    "bls-wages",
+    "home-warranty",
+    "hvac-cost",
+    "roof-replacement-cost",
+    "remodel-estimator",
+    "cli"
+  ],
+  "homepage": "https://homefaircost.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usoftglobal/homefaircost-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/usoftglobal/homefaircost-mcp/issues"
+  },
+  "author": "HomeFairCost (https://homefaircost.com)",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/cli.js mcp"
+  }
+}

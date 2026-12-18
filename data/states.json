@@ -1,0 +1,308 @@
+[
+  {
+    "code": "AL",
+    "name": "Alabama",
+    "slug": "alabama",
+    "isTop20": false
+  },
+  {
+    "code": "AK",
+    "name": "Alaska",
+    "slug": "alaska",
+    "isTop20": false
+  },
+  {
+    "code": "AZ",
+    "name": "Arizona",
+    "slug": "arizona",
+    "isTop20": true
+  },
+  {
+    "code": "AR",
+    "name": "Arkansas",
+    "slug": "arkansas",
+    "isTop20": false
+  },
+  {
+    "code": "CA",
+    "name": "California",
+    "slug": "california",
+    "isTop20": true
+  },
+  {
+    "code": "CO",
+    "name": "Colorado",
+    "slug": "colorado",
+    "isTop20": true
+  },
+  {
+    "code": "CT",
+    "name": "Connecticut",
+    "slug": "connecticut",
+    "isTop20": false
+  },
+  {
+    "code": "DE",
+    "name": "Delaware",
+    "slug": "delaware",
+    "isTop20": false
+  },
+  {
+    "code": "DC",
+    "name": "District of Columbia",
+    "slug": "district-of-columbia",
+    "isTop20": false
+  },
+  {
+    "code": "FL",
+    "name": "Florida",
+    "slug": "florida",
+    "isTop20": true
+  },
+  {
+    "code": "GA",
+    "name": "Georgia",
+    "slug": "georgia",
+    "isTop20": true
+  },
+  {
+    "code": "HI",
+    "name": "Hawaii",
+    "slug": "hawaii",
+    "isTop20": false
+  },
+  {
+    "code": "ID",
+    "name": "Idaho",
+    "slug": "idaho",
+    "isTop20": false
+  },
+  {
+    "code": "IL",
+    "name": "Illinois",
+    "slug": "illinois",
+    "isTop20": true
+  },
+  {
+    "code": "IN",
+    "name": "Indiana",
+    "slug": "indiana",
+    "isTop20": true
+  },
+  {
+    "code": "IA",
+    "name": "Iowa",
+    "slug": "iowa",
+    "isTop20": false
+  },
+  {
+    "code": "KS",
+    "name": "Kansas",
+    "slug": "kansas",
+    "isTop20": false
+  },
+  {
+    "code": "KY",
+    "name": "Kentucky",
+    "slug": "kentucky",
+    "isTop20": false
+  },
+  {
+    "code": "LA",
+    "name": "Louisiana",
+    "slug": "louisiana",
+    "isTop20": false
+  },
+  {
+    "code": "ME",
+    "name": "Maine",
+    "slug": "maine",
+    "isTop20": false
+  },
+  {
+    "code": "MD",
+    "name": "Maryland",
+    "slug": "maryland",
+    "isTop20": true
+  },
+  {
+    "code": "MA",
+    "name": "Massachusetts",
+    "slug": "massachusetts",
+    "isTop20": true
+  },
+  {
+    "code": "MI",
+    "name": "Michigan",
+    "slug": "michigan",
+    "isTop20": true
+  },
+  {
+    "code": "MN",
+    "name": "Minnesota",
+    "slug": "minnesota",
+    "isTop20": true
+  },
+  {
+    "code": "MS",
+    "name": "Mississippi",
+    "slug": "mississippi",
+    "isTop20": false
+  },
+  {
+    "code": "MO",
+    "name": "Missouri",
+    "slug": "missouri",
+    "isTop20": false
+  },
+  {
+    "code": "MT",
+    "name": "Montana",
+    "slug": "montana",
+    "isTop20": false
+  },
+  {
+    "code": "NE",
+    "name": "Nebraska",
+    "slug": "nebraska",
+    "isTop20": false
+  },
+  {
+    "code": "NV",
+    "name": "Nevada",
+    "slug": "nevada",
+    "isTop20": false
+  },
+  {
+    "code": "NH",
+    "name": "New Hampshire",
+    "slug": "new-hampshire",
+    "isTop20": false
+  },
+  {
+    "code": "NJ",
+    "name": "New Jersey",
+    "slug": "new-jersey",
+    "isTop20": true
+  },
+  {
+    "code": "NM",
+    "name": "New Mexico",
+    "slug": "new-mexico",
+    "isTop20": false
+  },
+  {
+    "code": "NY",
+    "name": "New York",
+    "slug": "new-york",
+    "isTop20": true
+  },
+  {
+    "code": "NC",
+    "name": "North Carolina",
+    "slug": "north-carolina",
+    "isTop20": true
+  },
+  {
+    "code": "ND",
+    "name": "North Dakota",
+    "slug": "north-dakota",
+    "isTop20": false
+  },
+  {
+    "code": "OH",
+    "name": "Ohio",
+    "slug": "ohio",
+    "isTop20": true
+  },
+  {
+    "code": "OK",
+    "name": "Oklahoma",
+    "slug": "oklahoma",
+    "isTop20": false
+  },
+  {
+    "code": "OR",
+    "name": "Oregon",
+    "slug": "oregon",
+    "isTop20": false
+  },
+  {
+    "code": "PA",
+    "name": "Pennsylvania",
+    "slug": "pennsylvania",
+    "isTop20": true
+  },
+  {
+    "code": "RI",
+    "name": "Rhode Island",
+    "slug": "rhode-island",
+    "isTop20": false
+  },
+  {
+    "code": "SC",
+    "name": "South Carolina",
+    "slug": "south-carolina",
+    "isTop20": false
+  },
+  {
+    "code": "SD",
+    "name": "South Dakota",
+    "slug": "south-dakota",
+    "isTop20": false
+  },
+  {
+    "code": "TN",
+    "name": "Tennessee",
+    "slug": "tennessee",
+    "isTop20": true
+  },
+  {
+    "code": "TX",
+    "name": "Texas",
+    "slug": "texas",
+    "isTop20": true
+  },
+  {
+    "code": "UT",
+    "name": "Utah",
+    "slug": "utah",
+    "isTop20": false
+  },
+  {
+    "code": "VT",
+    "name": "Vermont",
+    "slug": "vermont",
+    "isTop20": false
+  },
+  {
+    "code": "VA",
+    "name": "Virginia",
+    "slug": "virginia",
+    "isTop20": true
+  },
+  {
+    "code": "WA",
+    "name": "Washington",
+    "slug": "washington",
+    "isTop20": true
+  },
+  {
+    "code": "WV",
+    "name": "West Virginia",
+    "slug": "west-virginia",
+    "isTop20": false
+  },
+  {
+    "code": "WI",
+    "name": "Wisconsin",
+    "slug": "wisconsin",
+    "isTop20": false
+  },
+  {
+    "code": "WY",
+    "name": "Wyoming",
+    "slug": "wyoming",
+    "isTop20": false
+  }
+]

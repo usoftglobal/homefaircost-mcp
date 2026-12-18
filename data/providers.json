@@ -1,0 +1,489 @@
+[
+  {
+    "slug": "choice-home-warranty",
+    "name": "Choice Home Warranty",
+    "shortName": "Choice",
+    "officialUrl": "https://www.choicehomewarranty.com/",
+    "monthlyLow": 47,
+    "monthlyHigh": 65,
+    "typicalTotalPlanMonthly": 58,
+    "serviceFeeOptions": [
+      100
+    ],
+    "defaultServiceFee": 100,
+    "waitingPeriodDays": 30,
+    "workmanshipGuaranteeDays": 30,
+    "workmanshipLabel": "30 days parts & labor",
+    "hvacCapUsd": 3000,
+    "applianceCapUsd": 3000,
+    "waterHeaterCapUsd": 3000,
+    "roofLeakAddonCapUsd": 500,
+    "annualAggregateCapUsd": null,
+    "allowsOwnTechnician": false,
+    "coversUnknownPreExisting": false,
+    "excludedStates": [
+      "WA"
+    ],
+    "restrictedLocationsNote": "Unavailable in Washington (WA); California policies are underwritten by a separate state-licensed entity.",
+    "stateAvailabilitySummary": "49 states + DC (excludes WA)",
+    "bestProfileLabel": "Simple flat pricing for mid-age homes (Total Plan)",
+    "lowCapWarning": null,
+    "plans": [
+      {
+        "name": "Basic Plan",
+        "monthlyLow": 47,
+        "monthlyHigh": 55,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": false,
+        "notes": "Covers heating, electrical, plumbing, water heater, oven, dishwasher — NO central AC or fridge."
+      },
+      {
+        "name": "Total Plan",
+        "monthlyLow": 55,
+        "monthlyHigh": 65,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Adds central AC, refrigerator, clothes washer, and dryer; $3,000 cap per item."
+      }
+    ]
+  },
+  {
+    "slug": "american-home-shield",
+    "name": "American Home Shield",
+    "shortName": "AHS",
+    "officialUrl": "https://www.ahs.com/",
+    "monthlyLow": 30,
+    "monthlyHigh": 100,
+    "typicalTotalPlanMonthly": 64,
+    "serviceFeeOptions": [
+      100,
+      125
+    ],
+    "defaultServiceFee": 100,
+    "waitingPeriodDays": 30,
+    "workmanshipGuaranteeDays": 30,
+    "workmanshipLabel": "30 days workmanship",
+    "hvacCapUsd": 5000,
+    "applianceCapUsd": 4000,
+    "waterHeaterCapUsd": 5000,
+    "roofLeakAddonCapUsd": 1000,
+    "annualAggregateCapUsd": 50000,
+    "allowsOwnTechnician": false,
+    "coversUnknownPreExisting": true,
+    "excludedStates": [
+      "AK"
+    ],
+    "restrictedLocationsNote": "Available in 49 states (excludes Alaska; New York City boroughs restricted though upstate NY is served).",
+    "stateAvailabilitySummary": "49 states (excl. AK; NYC restricted)",
+    "bestProfileLabel": "Older homes needing unknown pre-existing coverage",
+    "lowCapWarning": null,
+    "plans": [
+      {
+        "name": "ShieldSilver",
+        "monthlyLow": 30,
+        "monthlyHigh": 45,
+        "coversSystems": true,
+        "coversAppliances": false,
+        "coversAc": true,
+        "notes": "Covers 14 major home systems (HVAC, electrical, plumbing, water heater); no kitchen/laundry appliances."
+      },
+      {
+        "name": "ShieldGold",
+        "monthlyLow": 50,
+        "monthlyHigh": 68,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Adds kitchen and laundry appliances ($2,000 appliance limit; $5,000 HVAC limit)."
+      },
+      {
+        "name": "ShieldPlatinum",
+        "monthlyLow": 80,
+        "monthlyHigh": 105,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "coversRoofLeakIncluded": true,
+        "notes": "Raises appliance cap to $4,000 and adds $1,000 roof-leak coverage plus code modifications."
+      }
+    ]
+  },
+  {
+    "slug": "afc-home-warranty",
+    "name": "AFC Home Warranty",
+    "shortName": "AFC",
+    "officialUrl": "https://www.afchomeclub.com/",
+    "monthlyLow": 50,
+    "monthlyHigh": 120,
+    "typicalTotalPlanMonthly": 78,
+    "serviceFeeOptions": [
+      75,
+      100,
+      125
+    ],
+    "defaultServiceFee": 100,
+    "waitingPeriodDays": 30,
+    "workmanshipGuaranteeDays": 365,
+    "workmanshipLabel": "1–3 year workmanship guarantee",
+    "hvacCapUsd": 3000,
+    "applianceCapUsd": 3000,
+    "waterHeaterCapUsd": 3000,
+    "roofLeakAddonCapUsd": 500,
+    "annualAggregateCapUsd": null,
+    "allowsOwnTechnician": true,
+    "coversUnknownPreExisting": false,
+    "excludedStates": [
+      "HI"
+    ],
+    "restrictedLocationsNote": "Broad US availability (excludes HI; verify state contract disclosures in CA/NY before enrolling).",
+    "stateAvailabilitySummary": "49 states (check state-specific terms)",
+    "bestProfileLabel": "Homeowners who insist on choosing their own licensed pro",
+    "lowCapWarning": null,
+    "plans": [
+      {
+        "name": "Silver Plan",
+        "monthlyLow": 48,
+        "monthlyHigh": 56,
+        "coversSystems": false,
+        "coversAppliances": true,
+        "coversAc": false,
+        "notes": "Appliance-focused coverage; excludes HVAC and plumbing."
+      },
+      {
+        "name": "Gold Plan",
+        "monthlyLow": 68,
+        "monthlyHigh": 78,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "15 core systems and appliances including AC, furnace, and water heater."
+      },
+      {
+        "name": "Platinum Plan",
+        "monthlyLow": 78,
+        "monthlyHigh": 89,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Adds plumbing stoppages, built-in microwave, and icemaker."
+      },
+      {
+        "name": "Diamond Plan",
+        "monthlyLow": 112,
+        "monthlyHigh": 125,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Adds exterior water/sewer lines and electronics protection."
+      }
+    ]
+  },
+  {
+    "slug": "select-home-warranty",
+    "name": "Select Home Warranty",
+    "shortName": "Select",
+    "officialUrl": "https://www.selecthomewarranty.com/",
+    "monthlyLow": 44,
+    "monthlyHigh": 65,
+    "typicalTotalPlanMonthly": 54,
+    "serviceFeeOptions": [
+      75,
+      100
+    ],
+    "defaultServiceFee": 75,
+    "waitingPeriodDays": 30,
+    "workmanshipGuaranteeDays": 30,
+    "workmanshipLabel": "30 days parts & labor",
+    "hvacCapUsd": 3000,
+    "applianceCapUsd": 500,
+    "waterHeaterCapUsd": 500,
+    "roofLeakAddonCapUsd": 400,
+    "annualAggregateCapUsd": null,
+    "allowsOwnTechnician": false,
+    "coversUnknownPreExisting": false,
+    "excludedStates": [
+      "WA"
+    ],
+    "restrictedLocationsNote": "Unavailable in Washington (WA); state underwriting varies in NY/NV.",
+    "stateAvailabilitySummary": "49 states (excludes WA)",
+    "bestProfileLabel": "Budget entry monthly fee — watch the $500 item cap",
+    "lowCapWarning": "Low Per-Item Cap Alert: Select Home Warranty caps most appliances, water heaters, plumbing, and electrical systems at $500 per item — far below real 2026 replacement costs.",
+    "plans": [
+      {
+        "name": "Bronze Care",
+        "monthlyLow": 44,
+        "monthlyHigh": 52,
+        "coversSystems": false,
+        "coversAppliances": true,
+        "coversAc": false,
+        "notes": "Kitchen and laundry appliances only ($500 per-item limit)."
+      },
+      {
+        "name": "Gold Care",
+        "monthlyLow": 48,
+        "monthlyHigh": 56,
+        "coversSystems": true,
+        "coversAppliances": false,
+        "coversAc": true,
+        "notes": "Systems only: HVAC ($3,000 cap), water heater & plumbing ($500 cap)."
+      },
+      {
+        "name": "Platinum Care",
+        "monthlyLow": 54,
+        "monthlyHigh": 65,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "coversRoofLeakIncluded": true,
+        "notes": "Combines systems + appliances; retains $500 cap on most non-HVAC items."
+      }
+    ]
+  },
+  {
+    "slug": "liberty-home-guard",
+    "name": "Liberty Home Guard",
+    "shortName": "Liberty",
+    "officialUrl": "https://www.libertyhomeguard.com/",
+    "monthlyLow": 44,
+    "monthlyHigh": 72,
+    "typicalTotalPlanMonthly": 62,
+    "serviceFeeOptions": [
+      65,
+      85,
+      100,
+      125
+    ],
+    "defaultServiceFee": 85,
+    "waitingPeriodDays": 30,
+    "workmanshipGuaranteeDays": 60,
+    "workmanshipLabel": "60 days workmanship",
+    "hvacCapUsd": 6000,
+    "applianceCapUsd": 2000,
+    "waterHeaterCapUsd": 2000,
+    "roofLeakAddonCapUsd": 500,
+    "annualAggregateCapUsd": null,
+    "allowsOwnTechnician": false,
+    "coversUnknownPreExisting": false,
+    "excludedStates": [],
+    "restrictedLocationsNote": "Available across all 50 US states including CA, NY, and WA.",
+    "stateAvailabilitySummary": "All 50 states + DC",
+    "bestProfileLabel": "50-state availability + custom add-ons & $6k HVAC cap",
+    "lowCapWarning": null,
+    "plans": [
+      {
+        "name": "Appliance Guard",
+        "monthlyLow": 44,
+        "monthlyHigh": 52,
+        "coversSystems": false,
+        "coversAppliances": true,
+        "coversAc": false,
+        "notes": "Covers 9 major kitchen and laundry appliances ($2,000 per item)."
+      },
+      {
+        "name": "Systems Guard",
+        "monthlyLow": 49,
+        "monthlyHigh": 58,
+        "coversSystems": true,
+        "coversAppliances": false,
+        "coversAc": true,
+        "notes": "HVAC (up to $6,000), water heater, plumbing, and electrical ($2,000)."
+      },
+      {
+        "name": "Total Home Guard",
+        "monthlyLow": 58,
+        "monthlyHigh": 72,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Combines Systems + Appliances across all 50 states."
+      }
+    ]
+  },
+  {
+    "slug": "first-american-home-warranty",
+    "name": "First American Home Warranty",
+    "shortName": "First American",
+    "officialUrl": "https://www.firstam.com/home-warranty/",
+    "monthlyLow": 35,
+    "monthlyHigh": 82,
+    "typicalTotalPlanMonthly": 58,
+    "serviceFeeOptions": [
+      100,
+      125
+    ],
+    "defaultServiceFee": 100,
+    "waitingPeriodDays": 30,
+    "workmanshipGuaranteeDays": 30,
+    "workmanshipLabel": "30 days parts & labor",
+    "hvacCapUsd": null,
+    "applianceCapUsd": 3500,
+    "waterHeaterCapUsd": null,
+    "roofLeakAddonCapUsd": 1500,
+    "annualAggregateCapUsd": null,
+    "allowsOwnTechnician": false,
+    "coversUnknownPreExisting": false,
+    "excludedStates": [
+      "NY",
+      "DC",
+      "AK",
+      "HI",
+      "ME",
+      "ND",
+      "VT",
+      "WY"
+    ],
+    "restrictedLocationsNote": "Unavailable in NY, DC, AK, HI, ME, ND, VT, WY (available in CA, TX, FL, WA, PA, IL, OH, GA, etc.).",
+    "stateAvailabilitySummary": "43 states (excludes NY & DC)",
+    "bestProfileLabel": "Uncapped HVAC/plumbing/electrical system payouts (excl. NY/DC)",
+    "lowCapWarning": null,
+    "plans": [
+      {
+        "name": "Starter Plan",
+        "monthlyLow": 35,
+        "monthlyHigh": 47,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": false,
+        "notes": "Heating, plumbing, electrical, water heater, and kitchen basics — excludes central AC."
+      },
+      {
+        "name": "Essential Plan",
+        "monthlyLow": 50,
+        "monthlyHigh": 59,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Adds central AC, washer, dryer; uncapped core systems + $3,500 appliance cap."
+      },
+      {
+        "name": "Premier Plan",
+        "monthlyLow": 70,
+        "monthlyHigh": 84,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Upgrades appliance cap up to $7,000 plus enhanced code/haul-away allowances."
+      }
+    ]
+  },
+  {
+    "slug": "2-10-home-buyers-warranty",
+    "name": "2-10 Home Buyers Warranty",
+    "shortName": "2-10 HBW",
+    "officialUrl": "https://www.2-10.com/",
+    "monthlyLow": 27,
+    "monthlyHigh": 83,
+    "typicalTotalPlanMonthly": 55,
+    "serviceFeeOptions": [
+      65,
+      85,
+      100
+    ],
+    "defaultServiceFee": 85,
+    "waitingPeriodDays": 30,
+    "workmanshipGuaranteeDays": 30,
+    "workmanshipLabel": "30 days (service-fee credit guarantee)",
+    "hvacCapUsd": 5000,
+    "applianceCapUsd": 2000,
+    "waterHeaterCapUsd": 2000,
+    "roofLeakAddonCapUsd": 1000,
+    "annualAggregateCapUsd": 25000,
+    "allowsOwnTechnician": false,
+    "coversUnknownPreExisting": false,
+    "excludedStates": [],
+    "restrictedLocationsNote": "Widely available across US states including CA, NY, and WA (verify structural vs. systems plan terms by state).",
+    "stateAvailabilitySummary": "50 states (systems & appliances)",
+    "bestProfileLabel": "Low $65 service fee & budget kitchen-only entry tier",
+    "lowCapWarning": null,
+    "plans": [
+      {
+        "name": "Simply Kitchen",
+        "monthlyLow": 27,
+        "monthlyHigh": 35,
+        "coversSystems": false,
+        "coversAppliances": true,
+        "coversAc": false,
+        "notes": "Kitchen appliances only ($2,000 cap); no HVAC or laundry."
+      },
+      {
+        "name": "Complete Home",
+        "monthlyLow": 42,
+        "monthlyHigh": 58,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Adds HVAC ($5,000 cap), plumbing, electrical, and water heater."
+      },
+      {
+        "name": "Pinnacle Home",
+        "monthlyLow": 60,
+        "monthlyHigh": 83,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Adds washer/dryer, garage opener, and enhanced replacement coverage."
+      }
+    ]
+  },
+  {
+    "slug": "cinch-home-services",
+    "name": "Cinch Home Services",
+    "shortName": "Cinch",
+    "officialUrl": "https://www.cinchhomeservices.com/",
+    "monthlyLow": 30,
+    "monthlyHigh": 76,
+    "typicalTotalPlanMonthly": 60,
+    "serviceFeeOptions": [
+      100,
+      125,
+      150
+    ],
+    "defaultServiceFee": 125,
+    "waitingPeriodDays": 30,
+    "workmanshipGuaranteeDays": 180,
+    "workmanshipLabel": "180 days workmanship guarantee",
+    "hvacCapUsd": 2000,
+    "applianceCapUsd": 2000,
+    "waterHeaterCapUsd": 2000,
+    "roofLeakAddonCapUsd": 0,
+    "annualAggregateCapUsd": 10000,
+    "allowsOwnTechnician": false,
+    "coversUnknownPreExisting": true,
+    "excludedStates": [],
+    "restrictedLocationsNote": "Available nationwide (CA, NY, and WA underwritten via state-specific service entities).",
+    "stateAvailabilitySummary": "50 states + DC",
+    "bestProfileLabel": "180-day workmanship guarantee + rust/unknown defect coverage",
+    "lowCapWarning": null,
+    "plans": [
+      {
+        "name": "Appliances Plan",
+        "monthlyLow": 30,
+        "monthlyHigh": 45,
+        "coversSystems": false,
+        "coversAppliances": true,
+        "coversAc": false,
+        "notes": "Kitchen & laundry appliances with 180-day repair guarantee."
+      },
+      {
+        "name": "Built-In Systems",
+        "monthlyLow": 38,
+        "monthlyHigh": 54,
+        "coversSystems": true,
+        "coversAppliances": false,
+        "coversAc": true,
+        "notes": "HVAC, plumbing, electrical, and water heater ($2,000 item / $10k annual cap)."
+      },
+      {
+        "name": "Complete Home",
+        "monthlyLow": 52,
+        "monthlyHigh": 76,
+        "coversSystems": true,
+        "coversAppliances": true,
+        "coversAc": true,
+        "notes": "Combines systems + appliances plus homeowners insurance deductible credit."
+      }
+    ]
+  }
+]

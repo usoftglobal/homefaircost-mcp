@@ -1,0 +1,1239 @@
+[
+  {
+    "slug": "water-heater-replacement",
+    "name": "Water Heater Replacement",
+    "shortName": "Water Heater",
+    "category": "Plumbing & Water",
+    "primaryTrade": "plumbers",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Tank Capacity",
+    "scaleUnit": "gal",
+    "scaleMin": 40,
+    "scaleMax": 80,
+    "defaultScale": 50,
+    "scaleDivisor": 50,
+    "baseHoursPerUnit": 5.5,
+    "materialLowPerUnit": 680,
+    "materialMedianPerUnit": 1050,
+    "materialHighPerUnit": 1850,
+    "wastePct": 0.05,
+    "permitAndDisposalLow": 150,
+    "permitAndDisposalMedian": 260,
+    "permitAndDisposalHigh": 480,
+    "tiers": [
+      {
+        "id": "electric-tank",
+        "label": "Standard Electric Tank",
+        "shortLabel": "Electric",
+        "materialMultiplier": 0.85,
+        "laborMultiplier": 0.92,
+        "notes": "Simplest swap; no exhaust flue rework."
+      },
+      {
+        "id": "gas-tank",
+        "label": "Atmospheric Gas Tank",
+        "shortLabel": "Gas Tank",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Most common US replacement; checks vent & expansion tank."
+      },
+      {
+        "id": "hybrid-heat-pump",
+        "label": "Hybrid Heat Pump Tank",
+        "shortLabel": "Heat Pump",
+        "materialMultiplier": 2.05,
+        "laborMultiplier": 1.25,
+        "notes": "Lowest annual operating cost; check state HEAR/utility rebates after federal 25C expired."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "standard",
+        "label": "Like-for-Like Garage/Basement",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "attic",
+        "label": "Tight Closet or Attic Pull",
+        "laborMultiplier": 1.35,
+        "extraFixedUsd": 180
+      },
+      {
+        "id": "code-upgrade",
+        "label": "Needs Expansion Tank / Vent / Pan",
+        "laborMultiplier": 1.25,
+        "extraFixedUsd": 320
+      }
+    ]
+  },
+  {
+    "slug": "window-replacement",
+    "name": "Window Replacement",
+    "shortName": "Windows",
+    "category": "Exterior & Yard",
+    "primaryTrade": "carpenters",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Number of Windows",
+    "scaleUnit": "windows",
+    "scaleMin": 1,
+    "scaleMax": 25,
+    "defaultScale": 10,
+    "scaleDivisor": 1,
+    "baseHoursPerUnit": 3,
+    "materialLowPerUnit": 320,
+    "materialMedianPerUnit": 510,
+    "materialHighPerUnit": 840,
+    "wastePct": 0.04,
+    "permitAndDisposalLow": 180,
+    "permitAndDisposalMedian": 340,
+    "permitAndDisposalHigh": 650,
+    "tiers": [
+      {
+        "id": "vinyl",
+        "label": "Double-Pane Vinyl",
+        "shortLabel": "Vinyl",
+        "materialMultiplier": 0.88,
+        "laborMultiplier": 0.95,
+        "notes": "Best value for most US homes; $500–$820 per window installed."
+      },
+      {
+        "id": "fiberglass",
+        "label": "Composite / Fiberglass",
+        "shortLabel": "Fiberglass",
+        "materialMultiplier": 1.22,
+        "laborMultiplier": 1.05,
+        "notes": "Stiffer frame and tighter seals for extreme temperature swings."
+      },
+      {
+        "id": "wood-clad",
+        "label": "Aluminum-Clad Wood",
+        "shortLabel": "Wood-Clad",
+        "materialMultiplier": 1.65,
+        "laborMultiplier": 1.18,
+        "notes": "Historic and custom homes; highest material and finish trim labor."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "retrofit",
+        "label": "Pocket / Insert Replacement (1st Floor)",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "second-story",
+        "label": "2nd Story / Ladder Access",
+        "laborMultiplier": 1.22,
+        "extraFixedUsd": 250
+      },
+      {
+        "id": "full-frame",
+        "label": "Full-Frame Tear-Out & Trim",
+        "laborMultiplier": 1.45,
+        "materialMultiplier": 1.12,
+        "extraFixedUsd": 450
+      }
+    ]
+  },
+  {
+    "slug": "tankless-water-heater",
+    "name": "Tankless Water Heater Installation",
+    "shortName": "Tankless Heater",
+    "category": "Plumbing & Water",
+    "primaryTrade": "plumbers",
+    "secondaryTrade": "electricians",
+    "secondaryTradeShare": 0.2,
+    "scaleLabel": "Flow Rate Capacity",
+    "scaleUnit": "GPM",
+    "scaleMin": 5,
+    "scaleMax": 11,
+    "defaultScale": 8,
+    "scaleDivisor": 8,
+    "baseHoursPerUnit": 12.5,
+    "materialLowPerUnit": 1350,
+    "materialMedianPerUnit": 2050,
+    "materialHighPerUnit": 3150,
+    "wastePct": 0.06,
+    "permitAndDisposalLow": 250,
+    "permitAndDisposalMedian": 420,
+    "permitAndDisposalHigh": 780,
+    "tiers": [
+      {
+        "id": "electric-tankless",
+        "label": "Whole-Home Electric",
+        "shortLabel": "Electric",
+        "materialMultiplier": 0.68,
+        "laborMultiplier": 1.05,
+        "notes": "Lower unit price, but often requires 150A–200A panel capacity & heavy-gauge breakers."
+      },
+      {
+        "id": "gas-condensing",
+        "label": "Condensing Gas (PVC Vent)",
+        "shortLabel": "Condensing Gas",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Most popular US upgrade (Navien, Rinnai); uses PVC exhaust venting."
+      },
+      {
+        "id": "gas-recirc",
+        "label": "High-GPM Gas + Built-In Recirc",
+        "shortLabel": "Gas + Recirc",
+        "materialMultiplier": 1.32,
+        "laborMultiplier": 1.15,
+        "notes": "Near-instant hot water for 3+ bath homes."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "like-for-like",
+        "label": "Existing Tankless Swap",
+        "laborMultiplier": 0.68
+      },
+      {
+        "id": "tank-conversion",
+        "label": "Tank-to-Tankless Conversion",
+        "laborMultiplier": 1,
+        "extraFixedUsd": 350
+      },
+      {
+        "id": "gas-upsize",
+        "label": "Gas Line Upsizing / New Vent Run",
+        "laborMultiplier": 1.32,
+        "extraFixedUsd": 750
+      }
+    ]
+  },
+  {
+    "slug": "roof-replacement",
+    "name": "Roof Replacement",
+    "shortName": "Roof Replacement",
+    "category": "Roofing",
+    "primaryTrade": "roofers",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Roof Area",
+    "scaleUnit": "sq ft",
+    "scaleMin": 1000,
+    "scaleMax": 4000,
+    "defaultScale": 2000,
+    "scaleDivisor": 100,
+    "baseHoursPerUnit": 2.75,
+    "materialLowPerUnit": 220,
+    "materialMedianPerUnit": 315,
+    "materialHighPerUnit": 455,
+    "wastePct": 0.12,
+    "permitAndDisposalLow": 550,
+    "permitAndDisposalMedian": 950,
+    "permitAndDisposalHigh": 1650,
+    "tiers": [
+      {
+        "id": "3-tab",
+        "label": "Economy 3-Tab Shingles",
+        "shortLabel": "3-Tab",
+        "materialMultiplier": 0.82,
+        "laborMultiplier": 0.94,
+        "notes": "Lowest upfront spend; 15–20 year practical life."
+      },
+      {
+        "id": "architectural",
+        "label": "Architectural / Dimensional",
+        "shortLabel": "Architectural",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "US standard (GAF Timberline HDZ / Owens Corning Duration); 25–30 year life."
+      },
+      {
+        "id": "class4-impact",
+        "label": "Class 4 Impact-Resistant",
+        "shortLabel": "Class 4 Hail",
+        "materialMultiplier": 1.24,
+        "laborMultiplier": 1.06,
+        "notes": "Popular in TX/CO/Midwest; may earn 10%–25% homeowner insurance discounts."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "walkable",
+        "label": "Low/Medium Pitch (4/12–6/12, 1 Layer)",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "steep",
+        "label": "Steep Pitch (8/12+) or Cut-Up Valleys",
+        "laborMultiplier": 1.28,
+        "materialMultiplier": 1.06,
+        "extraFixedUsd": 450
+      },
+      {
+        "id": "double-tearoff",
+        "label": "2-Layer Tear-Off + Decking Repairs",
+        "laborMultiplier": 1.38,
+        "extraFixedUsd": 1100
+      }
+    ]
+  },
+  {
+    "slug": "heat-pump-installation",
+    "name": "Heat Pump Installation",
+    "shortName": "Heat Pump",
+    "category": "HVAC",
+    "primaryTrade": "hvac-mechanics",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "System Capacity",
+    "scaleUnit": "tons",
+    "scaleMin": 2,
+    "scaleMax": 5,
+    "defaultScale": 3,
+    "scaleDivisor": 3,
+    "baseHoursPerUnit": 34,
+    "materialLowPerUnit": 5100,
+    "materialMedianPerUnit": 7800,
+    "materialHighPerUnit": 11800,
+    "wastePct": 0.04,
+    "permitAndDisposalLow": 300,
+    "permitAndDisposalMedian": 550,
+    "permitAndDisposalHigh": 980,
+    "tiers": [
+      {
+        "id": "single-stage",
+        "label": "Single-Stage 15 SEER2 (R-454B)",
+        "shortLabel": "15 SEER2",
+        "materialMultiplier": 0.86,
+        "laborMultiplier": 0.95,
+        "notes": "Meets 2026 A2L refrigerant standards; best for mild southern climates."
+      },
+      {
+        "id": "variable-inverter",
+        "label": "Variable Inverter 17–19 SEER2",
+        "shortLabel": "Inverter",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Quiet, tight humidity control, strong cold-weather output."
+      },
+      {
+        "id": "cold-climate",
+        "label": "Cold-Climate Hyper-Heat / Dual-Fuel",
+        "shortLabel": "Cold-Climate",
+        "materialMultiplier": 1.28,
+        "laborMultiplier": 1.15,
+        "notes": "Maintains capacity below 5°F; common in Northeast & Midwest."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "existing-ducts",
+        "label": "Existing Ductwork & 240V Circuit",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "mini-split",
+        "label": "Multi-Zone Ductless Mini-Split (3 Heads)",
+        "laborMultiplier": 1.18,
+        "materialMultiplier": 1.06,
+        "extraFixedUsd": 450
+      },
+      {
+        "id": "duct-and-electric",
+        "label": "Duct Modifications + Dedicated Breaker",
+        "laborMultiplier": 1.32,
+        "extraFixedUsd": 1150
+      }
+    ]
+  },
+  {
+    "slug": "furnace-replacement",
+    "name": "Furnace Replacement",
+    "shortName": "Furnace",
+    "category": "HVAC",
+    "primaryTrade": "hvac-mechanics",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Heating Output",
+    "scaleUnit": "k BTU",
+    "scaleMin": 40,
+    "scaleMax": 120,
+    "defaultScale": 80,
+    "scaleDivisor": 80,
+    "baseHoursPerUnit": 18,
+    "materialLowPerUnit": 2250,
+    "materialMedianPerUnit": 3450,
+    "materialHighPerUnit": 5250,
+    "wastePct": 0.04,
+    "permitAndDisposalLow": 220,
+    "permitAndDisposalMedian": 380,
+    "permitAndDisposalHigh": 680,
+    "tiers": [
+      {
+        "id": "gas-80",
+        "label": "80% AFUE Single-Stage Gas",
+        "shortLabel": "80% Gas",
+        "materialMultiplier": 0.84,
+        "laborMultiplier": 0.94,
+        "notes": "Uses existing metal B-vent chimney; lowest installed cost."
+      },
+      {
+        "id": "gas-96",
+        "label": "96% AFUE Condensing Two-Stage",
+        "shortLabel": "96% Gas",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Standard cold-climate upgrade; uses side-wall PVC intake/exhaust."
+      },
+      {
+        "id": "electric-or-oil",
+        "label": "Modulating 98% Gas / High-Eff Oil",
+        "shortLabel": "98% Modulating",
+        "materialMultiplier": 1.35,
+        "laborMultiplier": 1.15,
+        "notes": "Quietest variable blower and tightest room-to-room temperature control."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "basement",
+        "label": "Open Basement Swap",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "attic-crawl",
+        "label": "Horizontal Attic or Crawlspace",
+        "laborMultiplier": 1.28,
+        "extraFixedUsd": 350
+      },
+      {
+        "id": "vent-rework",
+        "label": "New PVC Flue + Plenum Transition",
+        "laborMultiplier": 1.22,
+        "extraFixedUsd": 550
+      }
+    ]
+  },
+  {
+    "slug": "tree-removal",
+    "name": "Tree Removal",
+    "shortName": "Tree Removal",
+    "category": "Exterior & Yard",
+    "primaryTrade": "landscaping",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Tree Height",
+    "scaleUnit": "ft",
+    "scaleMin": 15,
+    "scaleMax": 90,
+    "defaultScale": 45,
+    "scaleDivisor": 45,
+    "baseHoursPerUnit": 11.5,
+    "materialLowPerUnit": 120,
+    "materialMedianPerUnit": 240,
+    "materialHighPerUnit": 520,
+    "wastePct": 0,
+    "permitAndDisposalLow": 90,
+    "permitAndDisposalMedian": 180,
+    "permitAndDisposalHigh": 420,
+    "tiers": [
+      {
+        "id": "open-fell",
+        "label": "Open Yard Clear Fell",
+        "shortLabel": "Open Yard",
+        "materialMultiplier": 0.75,
+        "laborMultiplier": 0.78,
+        "notes": "Tree can be dropped cleanly without rigging over structures."
+      },
+      {
+        "id": "climber-rig",
+        "label": "Climber & Rope Rigging",
+        "shortLabel": "Rigged",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Sectional takedown near fences, sheds, or garden beds."
+      },
+      {
+        "id": "crane-hazard",
+        "label": "Crane / Bucket Truck Hazard",
+        "shortLabel": "Crane / Utility",
+        "materialMultiplier": 2.2,
+        "laborMultiplier": 1.45,
+        "notes": "Overhanging roofs, dead/brittle oaks, or tight power-line proximity."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "leave-stump",
+        "label": "Cut Flush (No Stump Grinding)",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "stump-grind",
+        "label": "Include Stump Grinding (+6–8 in)",
+        "laborMultiplier": 1.15,
+        "extraFixedUsd": 225
+      },
+      {
+        "id": "emergency-storm",
+        "label": "Emergency Storm / Leaning Trunk",
+        "laborMultiplier": 1.42,
+        "extraFixedUsd": 400
+      }
+    ]
+  },
+  {
+    "slug": "pest-control",
+    "name": "Pest Control Cost",
+    "shortName": "Pest Control",
+    "category": "Exterior & Yard",
+    "primaryTrade": "pest-control",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Home Size",
+    "scaleUnit": "sq ft",
+    "scaleMin": 1000,
+    "scaleMax": 4500,
+    "defaultScale": 2000,
+    "scaleDivisor": 2000,
+    "baseHoursPerUnit": 2.6,
+    "materialLowPerUnit": 35,
+    "materialMedianPerUnit": 65,
+    "materialHighPerUnit": 130,
+    "wastePct": 0,
+    "permitAndDisposalLow": 10,
+    "permitAndDisposalMedian": 25,
+    "permitAndDisposalHigh": 60,
+    "tiers": [
+      {
+        "id": "one-time",
+        "label": "One-Time General Spray",
+        "shortLabel": "One-Time",
+        "materialMultiplier": 0.9,
+        "laborMultiplier": 0.88,
+        "notes": "Ants, spiders, occasional invaders ($120–$320 single visit)."
+      },
+      {
+        "id": "quarterly-annual",
+        "label": "Annual Quarterly Plan (4 Visits)",
+        "shortLabel": "Annual Plan",
+        "materialMultiplier": 2.4,
+        "laborMultiplier": 2.45,
+        "notes": "4 scheduled treatments + free callbacks ($450–$780/yr)."
+      },
+      {
+        "id": "rodent-bedbug",
+        "label": "Rodent Exclusion / Bed Bug Heat",
+        "shortLabel": "Rodent / Bed Bug",
+        "materialMultiplier": 4.5,
+        "laborMultiplier": 4.1,
+        "notes": "Multi-visit sealing, trapping, or thermal remediation."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "preventive",
+        "label": "Standard Perimeter Maintenance",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "moderate",
+        "label": "Active Indoor Infestation",
+        "laborMultiplier": 1.25,
+        "extraFixedUsd": 75
+      },
+      {
+        "id": "crawlspace",
+        "label": "Attic / Crawlspace Exclusion Work",
+        "laborMultiplier": 1.48,
+        "extraFixedUsd": 240
+      }
+    ]
+  },
+  {
+    "slug": "fence-installation",
+    "name": "Fence Installation",
+    "shortName": "Fence Install",
+    "category": "Exterior & Yard",
+    "primaryTrade": "carpenters",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Fence Length",
+    "scaleUnit": "linear ft",
+    "scaleMin": 50,
+    "scaleMax": 400,
+    "defaultScale": 150,
+    "scaleDivisor": 1,
+    "baseHoursPerUnit": 0.145,
+    "materialLowPerUnit": 11,
+    "materialMedianPerUnit": 18,
+    "materialHighPerUnit": 31,
+    "wastePct": 0.08,
+    "permitAndDisposalLow": 150,
+    "permitAndDisposalMedian": 320,
+    "permitAndDisposalHigh": 650,
+    "tiers": [
+      {
+        "id": "treated-pine",
+        "label": "Pressure-Treated Pine Privacy",
+        "shortLabel": "Pine Wood",
+        "materialMultiplier": 0.85,
+        "laborMultiplier": 0.96,
+        "notes": "Lowest upfront privacy option ($22–$34/linear ft installed)."
+      },
+      {
+        "id": "cedar-or-vinyl",
+        "label": "Western Red Cedar / Vinyl Privacy",
+        "shortLabel": "Cedar / Vinyl",
+        "materialMultiplier": 1.15,
+        "laborMultiplier": 1,
+        "notes": "Most durable backyard privacy standard ($30–$48/linear ft)."
+      },
+      {
+        "id": "ornamental-alum",
+        "label": "Ornamental Aluminum / Wrought Style",
+        "shortLabel": "Aluminum",
+        "materialMultiplier": 1.42,
+        "laborMultiplier": 1.08,
+        "notes": "HOA/pool-compliant low-maintenance perimeter ($38–$60/linear ft)."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "flat-soil",
+        "label": "Flat Yard & Clear Soil",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "gates-removal",
+        "label": "Old Fence Tear-Out + 2 Gates",
+        "laborMultiplier": 1.24,
+        "extraFixedUsd": 550
+      },
+      {
+        "id": "slope-rock",
+        "label": "Sloped Grade or Rocky Post Holes",
+        "laborMultiplier": 1.42,
+        "extraFixedUsd": 700
+      }
+    ]
+  },
+  {
+    "slug": "ac-replacement",
+    "name": "Central AC Replacement",
+    "shortName": "Central AC",
+    "category": "HVAC",
+    "primaryTrade": "hvac-mechanics",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Cooling Capacity",
+    "scaleUnit": "tons",
+    "scaleMin": 2,
+    "scaleMax": 5,
+    "defaultScale": 3,
+    "scaleDivisor": 3,
+    "baseHoursPerUnit": 22,
+    "materialLowPerUnit": 3100,
+    "materialMedianPerUnit": 4650,
+    "materialHighPerUnit": 7400,
+    "wastePct": 0.04,
+    "permitAndDisposalLow": 240,
+    "permitAndDisposalMedian": 420,
+    "permitAndDisposalHigh": 760,
+    "tiers": [
+      {
+        "id": "14-seer2",
+        "label": "14.3–15.2 SEER2 Single-Stage (R-454B)",
+        "shortLabel": "15 SEER2",
+        "materialMultiplier": 0.85,
+        "laborMultiplier": 0.96,
+        "notes": "Regional minimum efficiency; reliable baseline for moderate summers."
+      },
+      {
+        "id": "16-17-seer2",
+        "label": "16–17 SEER2 Two-Stage (R-454B)",
+        "shortLabel": "17 SEER2",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Better humidity removal in Southern/Midwest summers."
+      },
+      {
+        "id": "20-variable",
+        "label": "19–21 SEER2 Variable Inverter",
+        "shortLabel": "20+ SEER2",
+        "materialMultiplier": 1.38,
+        "laborMultiplier": 1.15,
+        "notes": "Quiet operation and peak utility savings in AZ/TX/FL."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "condenser-coil",
+        "label": "Condenser + Matched Evaporator Coil",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "lineset-pad",
+        "label": "New Copper Lineset + Disconnect + Pad",
+        "laborMultiplier": 1.22,
+        "extraFixedUsd": 550
+      },
+      {
+        "id": "attic-airhandler",
+        "label": "Tight Attic Air Handler + Drain Pan",
+        "laborMultiplier": 1.35,
+        "extraFixedUsd": 800
+      }
+    ]
+  },
+  {
+    "slug": "termite-treatment",
+    "name": "Termite Treatment",
+    "shortName": "Termite Control",
+    "category": "Exterior & Yard",
+    "primaryTrade": "pest-control",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Home Footprint",
+    "scaleUnit": "sq ft",
+    "scaleMin": 1000,
+    "scaleMax": 4500,
+    "defaultScale": 2000,
+    "scaleDivisor": 2000,
+    "baseHoursPerUnit": 8.5,
+    "materialLowPerUnit": 290,
+    "materialMedianPerUnit": 560,
+    "materialHighPerUnit": 1350,
+    "wastePct": 0.05,
+    "permitAndDisposalLow": 50,
+    "permitAndDisposalMedian": 110,
+    "permitAndDisposalHigh": 260,
+    "tiers": [
+      {
+        "id": "bait-stations",
+        "label": "Sentricon / Bait Station System",
+        "shortLabel": "Bait Stations",
+        "materialMultiplier": 0.9,
+        "laborMultiplier": 0.85,
+        "notes": "Low drilling impact; includes annual monitoring renewal fee ($300–$450/yr)."
+      },
+      {
+        "id": "liquid-barrier",
+        "label": "Liquid Soil Barrier (Termidor)",
+        "shortLabel": "Liquid Trench",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Gold-standard subterranean termite trench & slab injection ($900–$2,200)."
+      },
+      {
+        "id": "tent-fumigation",
+        "label": "Whole-House Tent Fumigation",
+        "shortLabel": "Tenting",
+        "materialMultiplier": 2.95,
+        "laborMultiplier": 2.35,
+        "notes": "Required for severe drywood termites (FL/CA/HI/Gulf Coast); $2,000–$5,000+."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "standard-perimeter",
+        "label": "Accessible Soil Perimeter",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "concrete-drill",
+        "label": "Patio / Driveway Concrete Drilling",
+        "laborMultiplier": 1.24,
+        "extraFixedUsd": 260
+      },
+      {
+        "id": "crawlspace-multi",
+        "label": "Crawlspace Pier Treatment + Spot Wood",
+        "laborMultiplier": 1.35,
+        "extraFixedUsd": 380
+      }
+    ]
+  },
+  {
+    "slug": "hvac-replacement",
+    "name": "Full HVAC System Replacement",
+    "shortName": "Full HVAC",
+    "category": "HVAC",
+    "primaryTrade": "hvac-mechanics",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Home Cooling Load",
+    "scaleUnit": "tons",
+    "scaleMin": 2,
+    "scaleMax": 5,
+    "defaultScale": 3,
+    "scaleDivisor": 3,
+    "baseHoursPerUnit": 38,
+    "materialLowPerUnit": 5400,
+    "materialMedianPerUnit": 8400,
+    "materialHighPerUnit": 13200,
+    "wastePct": 0.04,
+    "permitAndDisposalLow": 380,
+    "permitAndDisposalMedian": 680,
+    "permitAndDisposalHigh": 1200,
+    "tiers": [
+      {
+        "id": "standard-combo",
+        "label": "Standard 15 SEER2 AC + 80% Furnace",
+        "shortLabel": "Standard Combo",
+        "materialMultiplier": 0.84,
+        "laborMultiplier": 0.95,
+        "notes": "Dependable matched single-stage R-454B system."
+      },
+      {
+        "id": "mid-two-stage",
+        "label": "Mid-Tier 17 SEER2 AC + 96% Furnace",
+        "shortLabel": "Two-Stage",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Best balance of comfort, quietness, and utility cost."
+      },
+      {
+        "id": "premium-var",
+        "label": "Variable Inverter AC + Modulating Furnace",
+        "shortLabel": "Variable Pro",
+        "materialMultiplier": 1.38,
+        "laborMultiplier": 1.15,
+        "notes": "Communicating thermostat and maximum dehumidification."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "existing-ducts",
+        "label": "Keep Existing Ductwork",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "plenum-return",
+        "label": "New Plenums + Return Drop + Media Filter",
+        "laborMultiplier": 1.2,
+        "extraFixedUsd": 950
+      },
+      {
+        "id": "full-ducts",
+        "label": "Include Full Ductwork Replacement",
+        "laborMultiplier": 1.55,
+        "materialMultiplier": 1.22,
+        "extraFixedUsd": 2800
+      }
+    ]
+  },
+  {
+    "slug": "ac-repair",
+    "name": "AC Repair Cost",
+    "shortName": "AC Repair",
+    "category": "HVAC",
+    "primaryTrade": "hvac-mechanics",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Repair Scope Units",
+    "scaleUnit": "diag/hrs",
+    "scaleMin": 1,
+    "scaleMax": 8,
+    "defaultScale": 2,
+    "scaleDivisor": 1,
+    "baseHoursPerUnit": 1.25,
+    "materialLowPerUnit": 45,
+    "materialMedianPerUnit": 145,
+    "materialHighPerUnit": 360,
+    "wastePct": 0.05,
+    "permitAndDisposalLow": 0,
+    "permitAndDisposalMedian": 85,
+    "permitAndDisposalHigh": 165,
+    "tiers": [
+      {
+        "id": "capacitor-contactor",
+        "label": "Capacitor / Contactor / Drain Clear",
+        "shortLabel": "Minor Electrical",
+        "materialMultiplier": 0.45,
+        "laborMultiplier": 0.85,
+        "notes": "Common breakdown ($180–$480 total); parts cost under $40 wholesale."
+      },
+      {
+        "id": "blower-fan-leak",
+        "label": "Blower Motor / Refrigerant Leak Fix",
+        "shortLabel": "Mid Repair",
+        "materialMultiplier": 1.35,
+        "laborMultiplier": 1.15,
+        "notes": "Typical $550–$1,350 repair including leak search & recharge."
+      },
+      {
+        "id": "coil-compressor",
+        "label": "Evaporator Coil / Compressor Swap",
+        "shortLabel": "Major Component",
+        "materialMultiplier": 3.1,
+        "laborMultiplier": 1.9,
+        "notes": "Heavy $1,400–$2,900 repair; compare against replacement if unit is 11+ yrs old."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "weekday",
+        "label": "Standard Weekday Appointment",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "weekend-peak",
+        "label": "After-Hours / Weekend Emergency",
+        "laborMultiplier": 1.38,
+        "extraFixedUsd": 125
+      },
+      {
+        "id": "r410a-recharge",
+        "label": "Includes Refrigerant Top-Off (2–4 lbs)",
+        "laborMultiplier": 1.15,
+        "extraFixedUsd": 320
+      }
+    ]
+  },
+  {
+    "slug": "bathroom-remodel",
+    "name": "Bathroom Remodel",
+    "shortName": "Bath Remodel",
+    "category": "Electrical & Interior",
+    "primaryTrade": "carpenters",
+    "secondaryTrade": "plumbers",
+    "secondaryTradeShare": 0.35,
+    "scaleLabel": "Bathroom Floor Area",
+    "scaleUnit": "sq ft",
+    "scaleMin": 35,
+    "scaleMax": 180,
+    "defaultScale": 65,
+    "scaleDivisor": 65,
+    "baseHoursPerUnit": 82,
+    "materialLowPerUnit": 2900,
+    "materialMedianPerUnit": 6800,
+    "materialHighPerUnit": 13800,
+    "wastePct": 0.1,
+    "permitAndDisposalLow": 400,
+    "permitAndDisposalMedian": 850,
+    "permitAndDisposalHigh": 1750,
+    "tiers": [
+      {
+        "id": "cosmetic",
+        "label": "Cosmetic Refresh (Keep Tub & Layout)",
+        "shortLabel": "Refresh",
+        "materialMultiplier": 0.52,
+        "laborMultiplier": 0.56,
+        "notes": "New vanity, toilet, LVP/tile floor, paint, lighting ($6.5k–$11k)."
+      },
+      {
+        "id": "mid-gut",
+        "label": "Mid-Range Full Gut (Same Layout)",
+        "shortLabel": "Mid Gut",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "New porcelain tile shower, glass door, quartz vanity, waterproofing ($12k–$20k)."
+      },
+      {
+        "id": "primary-custom",
+        "label": "Primary Suite Custom Tile + Relocate Plumbing",
+        "shortLabel": "Custom Primary",
+        "materialMultiplier": 1.65,
+        "laborMultiplier": 1.48,
+        "notes": "Freestanding tub, curbless shower, heated floors ($22k–$38k+)."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "same-footprint",
+        "label": "Keep All Drain & Supply Locations",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "tub-to-shower",
+        "label": "Tub-to-Walk-In Shower Conversion",
+        "laborMultiplier": 1.18,
+        "extraFixedUsd": 850
+      },
+      {
+        "id": "slab-relocate",
+        "label": "Move Plumbing Lines / Subfloor Rot Repair",
+        "laborMultiplier": 1.38,
+        "extraFixedUsd": 1950
+      }
+    ]
+  },
+  {
+    "slug": "roof-repair",
+    "name": "Roof Repair Cost",
+    "shortName": "Roof Repair",
+    "category": "Roofing",
+    "primaryTrade": "roofers",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Damaged Area",
+    "scaleUnit": "sq ft",
+    "scaleMin": 10,
+    "scaleMax": 300,
+    "defaultScale": 60,
+    "scaleDivisor": 60,
+    "baseHoursPerUnit": 8.5,
+    "materialLowPerUnit": 120,
+    "materialMedianPerUnit": 290,
+    "materialHighPerUnit": 620,
+    "wastePct": 0.1,
+    "permitAndDisposalLow": 40,
+    "permitAndDisposalMedian": 110,
+    "permitAndDisposalHigh": 260,
+    "tiers": [
+      {
+        "id": "minor-boot",
+        "label": "Pipe Boot / Minor Shingle Patch",
+        "shortLabel": "Minor Patch",
+        "materialMultiplier": 0.55,
+        "laborMultiplier": 0.62,
+        "notes": "Single leak source, blown tabs, or rubber vent collar ($380–$750)."
+      },
+      {
+        "id": "flashing-valley",
+        "label": "Chimney Flashing / Valley Rebuild",
+        "shortLabel": "Flashing / Valley",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Step flashing, counterflashing, and ice-and-water membrane ($850–$1,650)."
+      },
+      {
+        "id": "deck-rot",
+        "label": "Decking Rot + Large Section Re-Roof",
+        "shortLabel": "Deck Repair",
+        "materialMultiplier": 1.65,
+        "laborMultiplier": 1.48,
+        "notes": "Plywood sheathing replacement and fascia/soffit carpentry ($1,400–$2,800)."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "single-story",
+        "label": "1-Story Walkable Pitch",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "two-story-steep",
+        "label": "2-Story or Steep Pitch (8/12+)",
+        "laborMultiplier": 1.32,
+        "extraFixedUsd": 220
+      },
+      {
+        "id": "emergency-tarp",
+        "label": "Emergency Storm Tarp + Rush Leak Fix",
+        "laborMultiplier": 1.45,
+        "extraFixedUsd": 350
+      }
+    ]
+  },
+  {
+    "slug": "driveway-paving",
+    "name": "Driveway Paving & Replacement",
+    "shortName": "Driveway Paving",
+    "category": "Exterior & Yard",
+    "primaryTrade": "carpenters",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Driveway Area",
+    "scaleUnit": "sq ft",
+    "scaleMin": 300,
+    "scaleMax": 1500,
+    "defaultScale": 600,
+    "scaleDivisor": 100,
+    "baseHoursPerUnit": 3.4,
+    "materialLowPerUnit": 290,
+    "materialMedianPerUnit": 495,
+    "materialHighPerUnit": 820,
+    "wastePct": 0.08,
+    "permitAndDisposalLow": 250,
+    "permitAndDisposalMedian": 600,
+    "permitAndDisposalHigh": 1350,
+    "tiers": [
+      {
+        "id": "gravel",
+        "label": "Compacted Crushed Gravel",
+        "shortLabel": "Gravel",
+        "materialMultiplier": 0.38,
+        "laborMultiplier": 0.45,
+        "notes": "Budget rural/long driveway option ($2–$4/sq ft)."
+      },
+      {
+        "id": "asphalt",
+        "label": "Hot-Mix Asphalt (3 in)",
+        "shortLabel": "Asphalt",
+        "materialMultiplier": 0.78,
+        "laborMultiplier": 0.82,
+        "notes": "Fast cure and cold-climate flex ($5–$9/sq ft); seal every 3–5 yrs."
+      },
+      {
+        "id": "concrete",
+        "label": "Reinforced Poured Concrete (4 in)",
+        "shortLabel": "Concrete",
+        "materialMultiplier": 1.15,
+        "laborMultiplier": 1.18,
+        "notes": "30+ year service life ($8–$14/sq ft); standard 4,000 PSI rebar/mesh."
+      },
+      {
+        "id": "pavers",
+        "label": "Interlocking Concrete Pavers",
+        "shortLabel": "Pavers",
+        "materialMultiplier": 1.85,
+        "laborMultiplier": 1.55,
+        "notes": "Highest curb appeal and spot-repairability ($14–$24/sq ft)."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "new-grade",
+        "label": "Prepared Subbase / Overlay",
+        "laborMultiplier": 0.88
+      },
+      {
+        "id": "tear-out",
+        "label": "Old Driveway Tear-Out & Haul",
+        "laborMultiplier": 1,
+        "extraFixedUsd": 850
+      },
+      {
+        "id": "thick-drainage",
+        "label": "6–8 in Gravel Base + Trench Drain",
+        "laborMultiplier": 1.25,
+        "extraFixedUsd": 1350
+      }
+    ]
+  },
+  {
+    "slug": "metal-roof",
+    "name": "Metal Roof Installation",
+    "shortName": "Metal Roof",
+    "category": "Roofing",
+    "primaryTrade": "roofers",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Roof Area",
+    "scaleUnit": "sq ft",
+    "scaleMin": 1000,
+    "scaleMax": 4000,
+    "defaultScale": 2000,
+    "scaleDivisor": 100,
+    "baseHoursPerUnit": 4.5,
+    "materialLowPerUnit": 480,
+    "materialMedianPerUnit": 730,
+    "materialHighPerUnit": 1080,
+    "wastePct": 0.1,
+    "permitAndDisposalLow": 650,
+    "permitAndDisposalMedian": 1100,
+    "permitAndDisposalHigh": 1900,
+    "tiers": [
+      {
+        "id": "exposed-fastener",
+        "label": "Exposed-Fastener Corrugated / Rib",
+        "shortLabel": "Rib / Corrugated",
+        "materialMultiplier": 0.68,
+        "laborMultiplier": 0.72,
+        "notes": "Lower upfront cost ($7–$11/sq ft); neoprene screw washers need replacement every 10–15 yrs."
+      },
+      {
+        "id": "standing-seam",
+        "label": "24-Gauge Standing Seam (Hidden Clip)",
+        "shortLabel": "Standing Seam",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Gold-standard residential metal roof ($11–$17/sq ft); 45–60 yr life."
+      },
+      {
+        "id": "aluminum-stone",
+        "label": "Coastal Aluminum / Stone-Coated Steel",
+        "shortLabel": "Coastal Aluminum",
+        "materialMultiplier": 1.32,
+        "laborMultiplier": 1.15,
+        "notes": "Salt-spray resistant for coastal FL/CA/Carolinas ($15–$22/sq ft)."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "simple-gable",
+        "label": "Simple Gable Roof (4/12–6/12)",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "hips-valleys",
+        "label": "Complex Hips, Dormers & Valleys",
+        "laborMultiplier": 1.3,
+        "materialMultiplier": 1.1,
+        "extraFixedUsd": 850
+      },
+      {
+        "id": "steep-tearoff",
+        "label": "Steep Pitch + Full Shingle Tear-Off",
+        "laborMultiplier": 1.38,
+        "extraFixedUsd": 1350
+      }
+    ]
+  },
+  {
+    "slug": "electrical-panel-upgrade",
+    "name": "Electrical Panel Upgrade",
+    "shortName": "Electrical Panel",
+    "category": "Electrical & Interior",
+    "primaryTrade": "electricians",
+    "secondaryTrade": null,
+    "secondaryTradeShare": 0,
+    "scaleLabel": "Service Amperage",
+    "scaleUnit": "Amps",
+    "scaleMin": 100,
+    "scaleMax": 400,
+    "defaultScale": 200,
+    "scaleDivisor": 200,
+    "baseHoursPerUnit": 13.5,
+    "materialLowPerUnit": 580,
+    "materialMedianPerUnit": 920,
+    "materialHighPerUnit": 1750,
+    "wastePct": 0.05,
+    "permitAndDisposalLow": 180,
+    "permitAndDisposalMedian": 340,
+    "permitAndDisposalHigh": 650,
+    "tiers": [
+      {
+        "id": "100-swap",
+        "label": "Like-for-Like 100A/150A Panel Swap",
+        "shortLabel": "Panel Swap",
+        "materialMultiplier": 0.72,
+        "laborMultiplier": 0.78,
+        "notes": "Replaces obsolete Federal Pacific/Zinsco panel without service-mast upsizing."
+      },
+      {
+        "id": "200a-upgrade",
+        "label": "Full 200A Service & Meter Upgrade",
+        "shortLabel": "200A Upgrade",
+        "materialMultiplier": 1,
+        "laborMultiplier": 1,
+        "notes": "Standard for EV chargers, heat pumps, and modern kitchens ($1,800–$3,800)."
+      },
+      {
+        "id": "400a-heavy",
+        "label": "400A Heavy-Up (Dual 200A Panels)",
+        "shortLabel": "400A Heavy-Up",
+        "materialMultiplier": 1.95,
+        "laborMultiplier": 1.75,
+        "notes": "Large all-electric homes with dual EVs, pool, or ADU ($4,200–$7,500)."
+      }
+    ],
+    "complexities": [
+      {
+        "id": "overhead-easy",
+        "label": "Accessible Garage Panel (Overhead)",
+        "laborMultiplier": 1
+      },
+      {
+        "id": "afci-grounding",
+        "label": "New Ground Rods + AFCI/GFCI Breakers",
+        "laborMultiplier": 1.18,
+        "extraFixedUsd": 420
+      },
+      {
+        "id": "underground-trench",
+        "label": "Underground Service Trench / Relocate",
+        "laborMultiplier": 1.48,
+        "extraFixedUsd": 1350
+      }
+    ]
+  }
+]
