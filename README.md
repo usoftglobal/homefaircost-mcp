@@ -1,5 +1,7 @@
 # homefaircost-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-usoftglobal-homefaircost-mcp-6cd651c6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-usoftglobal-homefaircost-mcp-6cd651c6)
+
 Open-source, zero-dependency **CLI & Model Context Protocol (MCP) server** for US home repair & remodel cost estimation, contractor quote auditing, official **BLS May 2025 OEWS** residential trade wage lookups across 50 states + DC, and 3-year **Home Warranty vs. Cash Reserve (HYSA)** breakeven math.
 
 Powered by the phone-free, zero-lead-gen dataset from **[HomeFairCost.com](https://homefaircost.com/)**.
