@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.usoftglobal/homefaircost-mcp",
   "title": "HomeFairCost US Home Repair Cost, BLS Wages & Home Warranty MCP",
-  "description": "Estimate state-localized US home repair & remodel costs across 18 projects and 50 states + DC using official BLS May 2025 OEWS trade wages, audit contractor quotes, and run 3-year Home Warranty vs. Cash Reserve breakeven math across 8 providers.",
+  "description": "Estimate US home repair costs with BLS OEWS May 2025 state trade wages and regional benchmarks.",
   "version": "1.0.0",
   "websiteUrl": "https://homefaircost.com",
   "repository": {
